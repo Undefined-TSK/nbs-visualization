@@ -57,19 +57,27 @@ catalog = json.loads((ROOT / 'references/catalog.json').read_text(encoding='utf-
 meta = json.loads((ROOT / 'references/catalog-meta.json').read_text(encoding='utf-8'))
 ids = [row.get('id') for row in catalog]
 check(len(ids) == len(set(ids)), 'catalog IDs unique')
-check(len(catalog) == meta['counts']['total'] == 789, 'catalog total matches 789')
-check(sum(row['authority'] == 'microsoft-official' for row in catalog) == 744, '744 Microsoft official records')
-check(sum(row['source'] == 'original_dictionary' for row in catalog) == 543, '543 original records preserved')
-check(sum(row['source'] == 'ecosystem_supplement' for row in catalog) == 158, '158 supplement records preserved')
-check(sum(row['source'] == 'expansion_official' for row in catalog) == 43, '43 verified expansion records')
-check(sum(row['authority'] == 'third-party' for row in catalog) == 3, '3 third-party records explicitly labelled')
+# 动态自洽校验：不硬编码总数，catalog 与 meta 计数一致即可
+check(len(catalog) == meta['counts']['total'], 'catalog total matches meta')
+for key, label in [('microsoft-official', 'Microsoft official'), ('external-authority', 'external authority'),
+                   ('community', 'community'), ('third-party', 'third-party')]:
+    actual = sum(row['authority'] == key for row in catalog)
+    check(actual == meta['counts'].get(key), f'{label} count matches meta ({actual})')
+check(sum(row['authority'] == 'third-party' for row in catalog) >= 1, 'third-party records explicitly labelled')
 required_fields = ['id', 'url', 'summary', 'authority', 'verification', 'group', 'chapters']
 for row in catalog:
     check(all(field in row for field in required_fields), f"required fields: {row.get('id')}")
     check(str(row.get('url', '')).startswith('https://'), f"HTTPS URL: {row.get('id')}")
     check(row.get('summary'), f"non-empty summary: {row.get('id')}")
-for expected in ['F001', 'F543', 'S158', 'E042', 'M002', 'M051', 'M052', 'M053']:
-    check(expected in ids, f'expected record {expected}')
+# 所有 md 文件引用到的目录 ID 必须真实存在（防止精简时误删被引用条目）
+referenced = set()
+for f in ROOT.rglob('*.md'):
+    if 'full-backup' in f.name:
+        continue
+    for m in re.finditer(r'\b([FSME]\d{3})\b', f.read_text(encoding='utf-8')):
+        referenced.add(m.group(1))
+missing = referenced - set(ids)
+check(not missing, f'all referenced IDs exist in catalog (missing: {sorted(missing)})')
 for excluded in ['M001', 'M006', 'M008', 'M019', 'M022', 'M023', 'M039']:
     check(excluded not in ids, f'excluded record {excluded} absent')
 

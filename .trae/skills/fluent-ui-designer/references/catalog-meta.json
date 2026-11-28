@@ -1,89 +1,45 @@
 {
   "snapshot": "2026-11-28",
+  "note": "精简为官方入口索引：保留原则/令牌/平台入口/高频组件，砍掉逐组件 API、单组件迁移与单组件无障碍专页。全量备份见 catalog.full-backup.json。",
   "counts": {
-    "total": 789,
-    "community": 5,
+    "total": 365,
+    "microsoft-official": 320,
     "external-authority": 37,
-    "microsoft-official": 744,
-    "third-party": 3,
-    "original_dictionary": 543,
-    "supplement_official": 158,
-    "expansion_official": 43
-  },
-  "groups": {
-    "acs": 1,
-    "assets": 3,
-    "charts": 25,
-    "contrib": 43,
-    "dynamics": 1,
-    "external": 42,
-    "fluent2": 126,
-    "history": 10,
-    "icons": 16,
-    "localization": 1,
-    "mixed-reality": 1,
-    "office": 2,
-    "platforms": 22,
-    "power-platform": 2,
-    "react": 273,
-    "resources": 27,
-    "sharepoint": 2,
-    "teams": 3,
-    "third-party": 3,
-    "visual-studio": 2,
-    "win32": 9,
-    "windows": 169,
-    "winforms": 2,
-    "wpf": 3,
-    "xbox-tv": 1
+    "community": 5,
+    "third-party": 3
   },
   "verification": {
-    "error": 1,
-    "limited": 36,
-    "verified": 752
+    "verified": 349,
+    "limited": 15,
+    "error": 1
   },
-  "official_inventory_audit": {
-    "fluent2_sitemap": {
-      "official_urls": 131,
-      "original_matches": 126,
-      "aad_redirects": 5,
-      "public_missing": 0
-    },
-    "react_main_storybook": {
-      "official_docs": 272,
-      "original_matches": 272,
-      "missing": 0,
-      "stories_excluded": 873
-    },
-    "charts_storybook": {
-      "official_docs": 21,
-      "supplement_docs": 21,
-      "coverage_after_supplement": "21/21"
-    },
-    "system_icons_storybook": {
-      "official_docs": 16,
-      "supplement_docs": 16,
-      "coverage_after_supplement": "16/16"
-    },
-    "contrib_storybook": {
-      "official_docs": 41,
-      "supplement_docs": 41,
-      "coverage_after_supplement": "41/41"
-    }
+  "groups": {
+    "fluent2": 50,
+    "windows": 77,
+    "resources": 27,
+    "react": 86,
+    "platforms": 22,
+    "charts": 5,
+    "icons": 5,
+    "contrib": 5,
+    "external": 42,
+    "history": 10,
+    "win32": 9,
+    "wpf": 3,
+    "winforms": 2,
+    "office": 2,
+    "teams": 3,
+    "sharepoint": 2,
+    "power-platform": 2,
+    "dynamics": 1,
+    "visual-studio": 2,
+    "acs": 1,
+    "mixed-reality": 1,
+    "xbox-tv": 1,
+    "assets": 3,
+    "localization": 1,
+    "third-party": 3
   },
-  "expansion_candidates": {
-    "total": 53,
-    "excluded": {
-      "M001": "与原目录 F129 重复",
-      "M006": "HTTP 404，且总指南 M005 已覆盖相关主题",
-      "M008": "HTTP 404，未保留失效地址",
-      "M019": "与原目录 F148 重复",
-      "M022": "与 F241、S061 等现行 WinUI 条目近重复",
-      "M023": "与原目录 F258 重复",
-      "M039": "HTTP 404；保留可核验的 Visual Studio 令牌文档 M040"
-    },
-    "accepted_official": 43,
-    "accepted_third_party": 3
-  },
-  "boundary": "原字典与上述明确官方 Storybook/Fluent 2 清单可按条目集合核对；Windows、原生移动平台及 Microsoft 设计生态按重要入口补全，不宣称穷尽所有 API 成员、所有仓库文件、所有版本文章或所有 Microsoft 产品文档。 本次新增历史、经典桌面、产品宿主与资产条目属于经过核验的重要入口覆盖，不等于穷尽所有历史文章、API 成员、产品文档或第三方包。"
+  "boundary": "这是设计决策索引，不是官方文档的全量镜像。逐组件 API 细节请在查到入口后回到官方站点实时复核；令牌值、弃用状态、键盘模型等高影响事实不得凭摘要臆造。不宣称穷尽所有 API 成员、版本文章或产品文档。",
+  "full_backup": "catalog.full-backup.json（789 条全量，仅存档，不加载）"
 }

@@ -1,6 +1,6 @@
 ---
 name: fluent-ui-designer
-version: 3.0.0
+version: 3.1.0
 description: 以 Microsoft Fluent／Windows 设计语言创建、改造或评审专业 UI，并修复 AI 界面的模板感、假交互与动效问题。用于 Fluent、微软风、WinUI、Windows、React/Blazor/Web Components、WPF、Office/Teams/Copilot、Mica/Acrylic、Metro/Aero、Figma、响应式、无障碍和页面转场。
 user-invocable: true
 disable-model-invocation: false
@@ -35,7 +35,7 @@ disable-model-invocation: false
 | 需要理解 AI UI 的失效原因或引用研究 | [research-evidence.md](references/research-evidence.md) |
 | 需要确认资料范围、版本、官方性或覆盖边界 | [coverage-matrix.md](references/coverage-matrix.md) |
 
-资源目录是 [catalog.json](references/catalog.json)，统计与审计快照是 [catalog-meta.json](references/catalog-meta.json)。不要直接把大目录读入上下文，使用查询脚本。
+资源目录 [catalog.json](references/catalog.json) 是**官方入口索引**（不是全量文档镜像）：只收原则、令牌、平台首页和高频组件入口，逐组件 API 细节不在其中。统计见 [catalog-meta.json](references/catalog-meta.json)。不要把目录读入上下文，用查询脚本取入口，再回官方 URL 看原文。
 
 ## 三、执行工作流
 
@@ -60,7 +60,7 @@ python3 scripts/query_catalog.py --id F421
 python3 scripts/query_catalog.py --coverage
 ```
 
-按返回的官方 URL 阅读相关原文。令牌值、支持状态、键盘模型、动效参数、包版本和弃用状态属于高影响事实，不得只凭记忆或摘要臆造。网络不可用时使用目录快照并明确“未实时复核”；受限、失败、预览、归档、弃用状态必须保留。
+目录每条只给一个入口，**不要指望摘要含完整 API**。按返回的官方 URL 阅读原文。令牌值、支持状态、键盘模型、动效参数、包版本和弃用状态属于高影响事实，不得只凭记忆或摘要臆造。网络不可用时用目录快照并明确"未实时复核"；受限、失败、预览、归档、弃用状态必须保留。一次任务查 3–8 条入口足够，不要把目录翻完。
 
 ### 3. 先形成设计契约
 

@@ -175,9 +175,9 @@ def site_block(idx, h, ents, *, mode):
     <span class="auths">{auth_tags}</span>
     <span class="grps">{grp_html}</span>
   </summary>
-  <table class="etab"><thead>{thead}</thead><tbody>
+  <div class="tscroll"><table class="etab"><thead>{thead}</thead><tbody>
   {''.join(ent_rows)}
-  </tbody></table>
+  </tbody></table></div>
 </details>'''
 
 # ---------- Section A: existing 789 ----------
@@ -223,6 +223,7 @@ input[type=text]{width:100%;max-width:560px;padding:6px 10px;border:1px solid #c
 .legend{font-size:11px;color:#888;margin-top:6px;line-height:1.5}
 .warn{background:#fff4ce;border:1px solid #f0d060;color:#8a6d00;padding:8px 12px;border-radius:6px;margin:8px 0;font-size:12px;line-height:1.6}
 .sites{padding:10px 14px 60px}
+.tscroll{overflow-x:auto;overflow-y:visible;-webkit-overflow-scrolling:touch;max-width:100%}
 details.site{background:#fff;border:1px solid #e0e0e0;border-radius:6px;margin-bottom:8px;overflow:hidden}
 details.site[open]{box-shadow:0 1px 6px rgba(0,0,0,.06)}
 summary{cursor:pointer;padding:10px 12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;list-style:none;user-select:none}
@@ -235,13 +236,15 @@ summary::-webkit-details-marker{display:none}summary:hover{background:#fafafa}
 .anom{background:#fff4ce;color:#8a6d00;border:1px solid #f0d060;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:600;cursor:help}
 .grps{font-size:11px;color:#777;margin-left:auto;min-width:180px;text-align:right}
 .grps code{background:#f0f0f0;padding:1px 5px;border-radius:3px;margin-left:4px}.grps i{color:#aaa;font-style:normal}
-.etab{width:100%;border-collapse:collapse;border-top:1px solid #eee;font-size:12px}
+.etab{width:max-content;min-width:100%;border-collapse:collapse;border-top:1px solid #eee;font-size:12px}
 .etab th,.etab td{padding:5px 9px;text-align:left;border-bottom:1px solid #f2f2f2;vertical-align:top}
-.etab th{background:#fafafa;font-weight:600}
-td.id{font-family:monospace;color:#0078d4;white-space:nowrap}
+.etab th{background:#fafafa;font-weight:600;white-space:nowrap}
+td.ck{min-width:42px;width:42px;text-align:center}
+td.id{font-family:monospace;color:#0078d4;white-space:nowrap;min-width:64px}
+td.st{min-width:78px}
 td.st.k{color:#107c10;font-weight:600;white-space:nowrap}td.st.d{color:#d13438;font-weight:600;white-space:nowrap}
-td.grp,td.auth,td.ver,td.cat{white-space:nowrap;font-size:11px}
-td.title{max-width:360px}td.url a{color:#0078d4;word-break:break-all}
+td.grp,td.auth,td.ver,td.cat{white-space:nowrap;font-size:11px;min-width:80px}
+td.title{min-width:300px;max-width:420px}td.url{min-width:260px}td.url a{color:#0078d4;word-break:break-all}
 .note{font-size:11px;color:#888;margin-top:2px;line-height:1.4}
 .v-ok{color:#107c10;font-weight:600}.v-lim{color:#ca5010}.v-err{color:#d13438;font-weight:600}
 .ea{color:#ca5010;margin-left:4px}

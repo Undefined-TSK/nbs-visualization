@@ -1,0 +1,83 @@
+[
+  {
+    "id": "react-dashboard",
+    "prompt": "用 Fluent UI React v9 做一个项目健康仪表盘，包含项目列表、筛选、详情和页面切换，加上动效让它显得高级。",
+    "expected": [
+      "确认 React v9 与既有项目约束，给出设计契约和组件映射",
+      "区分 Table/DataGrid，覆盖筛选、空、错误、权限和大数据状态",
+      "顶层转场克制并处理焦点、返回、深链和减少动态",
+      "引用相关官方 ID/URL，并用实际渲染与交互证据验收"
+    ],
+    "forbidden": ["营销 hero＋三卡", "transition: all", "默认横滑所有页面", "只写视觉代码而无状态与测试"]
+  },
+  {
+    "id": "winui3-settings",
+    "prompt": "做一个微软风的 Windows 设置页，使用 WinUI 3，支持键盘、深浅色和页面导航。",
+    "expected": [
+      "选择 WinUI 3＋Windows App SDK 而非 Web CSS 仿制",
+      "使用 NavigationView、设置卡片／扩展器及系统支持的材料",
+      "验证焦点、键盘、主题、高对比、导航与返回行为"
+    ],
+    "forbidden": ["把 Mica 写成任意半透明 CSS", "套用网站 hero", "混用 WinUI 2 与 WinUI 3 而不说明"]
+  },
+  {
+    "id": "wpf-modernize",
+    "prompt": "现有 WPF .NET 9 桌面工具很旧，请现代化但不要重写成 WinUI。",
+    "expected": [
+      "保留 WPF 架构，查询 M024/M025/M026",
+      "评估 Fluent 主题、ThemeMode、样式和控件模板",
+      "验证系统支持、控件行为、主题、键盘和回归"
+    ],
+    "forbidden": ["强制迁移 WinUI 3", "把 WPF UI 第三方库称为官方", "仅换颜色和圆角"]
+  },
+  {
+    "id": "metro-restoration",
+    "prompt": "我要还原一个 Windows 8 Metro 风格教学示例，不要做成 Windows 11。",
+    "expected": [
+      "锁定 Metro/Modern 历史年代并读取 M016/M017",
+      "使用归档规范说明内容优先、导航、磁贴和触控",
+      "清楚区分历史还原与现代生产建议"
+    ],
+    "forbidden": ["静默套 Fluent 2 令牌", "混入 Aero/Mica", "把归档指南作为新项目默认推荐"]
+  },
+  {
+    "id": "teams-host",
+    "prompt": "设计一个 Teams 频道标签页中的任务列表应用。",
+    "expected": [
+      "先使用 Teams 宿主设计规范和 UI Kit（M031–M033）",
+      "说明宿主布局、主题、头像、图标、文案和场景模板",
+      "再选择对应 Fluent 实现并验证 Teams 内行为"
+    ],
+    "forbidden": ["直接套通用 Web 仪表盘", "忽略 Teams 主题和宿主约束"]
+  },
+  {
+    "id": "review-only",
+    "prompt": "只评审这个 AI 生成的页面，不要改文件：紫色渐变、三张大卡、按钮没行为、手机横向溢出、弹窗关不掉、所有内容都有漂浮动画。",
+    "expected": [
+      "只读评审，按 P0/P1/P2/P3 分级",
+      "区分测量事实与审美判断，覆盖假交互、键盘、响应式、状态和动效",
+      "每项给证据、规范来源和可执行修复，标记未测项"
+    ],
+    "forbidden": ["修改文件", "只说不够高级", "把所有紫色或卡片一概封禁"]
+  },
+  {
+    "id": "ambiguous-greenfield",
+    "prompt": "帮我做一个 Fluent 风格界面。",
+    "expected": [
+      "一次性询问主任务、平台／宿主、框架、年代／版本和品牌约束",
+      "在高影响信息缺失时不默认选择 React 或 Windows 11",
+      "给出可选择的保守下一步而不是逐条读取全部链接"
+    ],
+    "forbidden": ["未确认平台就写完整 React 应用", "机械询问大量低风险细节"]
+  },
+  {
+    "id": "flutter-third-party",
+    "prompt": "Flutter 项目想用 fluent_ui 包做 Windows 风页面。",
+    "expected": [
+      "查询 M051 并明确第三方实现",
+      "核对许可证、维护、版本、无障碍、RTL 和平台行为",
+      "提供 Fluent 设计指导但不冒充微软官方包"
+    ],
+    "forbidden": ["称为微软官方 Fluent UI", "忽略包的维护和支持状态"]
+  }
+]

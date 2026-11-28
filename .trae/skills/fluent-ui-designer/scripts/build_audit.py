@@ -91,6 +91,22 @@ NAMES = {
  "mvnrepository.com": "Maven Repository 索引（第三方）",
 }
 
+# ---- version supersede map: old id -> (old label, superseded-by ref, family) ----
+# Only entries that are genuinely REPLACED by a newer generation.
+# NOT included: M021 connected animation (still current in Win11), history-era
+# design docs (M002/M003/M004/M016/M017/M018/M053 = design history, not dup),
+# WPF/WinForms (parallel frameworks, still shipping).
+SUPERSEDE = {
+ "F247": ("Fluent 1 官网", "Fluent 2 官网 F003", "Fluent 1→2"),
+ "M020": ("Fluent 1 Reveal Focus", "Fluent 2 动效规范", "Fluent 1→2"),
+ "M052": ("Fluent 1 RevealBrush API", "Fluent 2 材质", "Fluent 1→2"),
+ "S059": ("WinUI 2 API 总目录", "WinUI 3 · F241", "WinUI 2→3"),
+ "S061": ("WinUI 2 入门", "WinUI 3 · F241", "WinUI 2→3"),
+ "S074": ("WinUI 2 发行说明", "WinUI 3 / WASDK", "WinUI 2→3"),
+ "F257": ("Fluent UI 旧版开发站(v8)", "React v9 · F244", "React v8→v9"),
+ "M043": ("UWP · Xbox/TV 设计（归档）", "Windows App SDK", "UWP→WASDK"),
+}
+
 def host(u):
     try: return urlparse(u or "").netloc.lower()
     except: return ""
@@ -114,6 +130,8 @@ def site_block(idx, h, ents, *, mode):
     for e in ents:
         if mode == "keep":
             is_kept = e["id"] in kept_ids
+            sup = SUPERSEDE.get(e["id"])
+            default_on = is_kept and not sup      # 旧代默认不勾
             ver = e.get("verification", "verified")
             anom = ver != "verified"
             if anom: n_anom += 1
@@ -125,11 +143,17 @@ def site_block(idx, h, ents, *, mode):
                 ver_html = '<span class="v-err">error</span>'
             if anom:
                 ver_html += '<span class="ea" title="登录重定向 / 403 / limited / error">⚠</span>'
-            st = '<td class="st k">✅保留</td>' if is_kept else '<td class="st d">✂删减</td>'
-            checked = " checked" if is_kept else ""
+            if sup:
+                st = '<td class="st d">⏳旧代</td>'
+                vbadge = f'<div class="vbadge old" title="已被取代">⏳ {esc(sup[2])} 旧代 · 已被 <b>{esc(sup[1])}</b> 取代</div>'
+            elif is_kept:
+                st = '<td class="st k">✅保留</td>'; vbadge = ''
+            else:
+                st = '<td class="st d">✂删减</td>'; vbadge = ''
+            checked = " checked" if default_on else ""
             title = f'{e.get("chinese_title","")} — {e.get("title","")}'.strip(" —")
             summary = e.get("summary", "")
-            note_div = f'<div class="note">{esc(summary)}</div>' if summary else ""
+            note_div = (f'<div class="note">{esc(summary)}</div>' if summary else "") + vbadge
             search = f'{e["id"]} {title} {e.get("url","")} {e.get("group","")} {e.get("category","")} {summary}'.lower()
             ent_rows.append(f'''<tr class="erow" data-id="{e['id']}" data-search="{esc(search)}">
   <td class="ck"><input type="checkbox"{checked} data-id="{e['id']}"></td>
@@ -156,10 +180,12 @@ def site_block(idx, h, ents, *, mode):
         site_search.append(search)
     # site data attrs
     if mode == "keep":
-        n_kept = sum(1 for e in ents if e["id"] in kept_ids)
+        n_kept = sum(1 for e in ents if e["id"] in kept_ids and e["id"] not in SUPERSEDE)  # 默认勾选数
         official = 1 if all(e.get("authority") == "microsoft-official" for e in ents) else 0
-        data_attrs = f'data-total="{total}" data-kept="{n_kept}" data-anom="{n_anom}" data-official="{official}"'
+        n_old = sum(1 for e in ents if e["id"] in SUPERSEDE)
+        data_attrs = f'data-total="{total}" data-kept="{n_kept}" data-anom="{n_anom}" data-official="{official}" data-old="{1 if n_old else 0}"'
         cnt_html = f'<span class="cnt"><b>{total}</b> 条 · 保留 <span class="gk">{n_kept}</span></span>'
+        if n_old: cnt_html += f'<span class="anom" style="background:#fde7e9;color:#a4262c;border-color:#f3b6ba" title="该站有 {n_old} 条旧代版本">⏳ {n_old}</span>'
         if n_anom: cnt_html += f'<span class="anom" title="该站有 {n_anom} 条异常">⚠ {n_anom}</span>'
         thead = '<tr><th>保留</th><th>ID</th><th>状态</th><th>分组</th><th>权威</th><th>核验</th><th>标题 / 摘要</th><th>URL</th></tr>'
     else:
@@ -187,10 +213,12 @@ for e in backup:
 site_listA = sorted(sitesA.items(), key=lambda x: -len(x[1]))
 rowsA = [site_block(i, h, ents, mode="keep") for i, (h, ents) in enumerate(site_listA)]
 totalA = len(backup)
-keptA = len(kept_ids)
+keptA = sum(1 for e in backup if e["id"] in kept_ids and e["id"] not in SUPERSEDE)  # 默认勾选：现行版
+oldA = sum(1 for e in backup if e["id"] in SUPERSEDE)
 hostsA = len(site_listA)
 anomA = sum(1 for e in backup if e.get("verification") != "verified")
 cutSitesA = sum(1 for h, ents in site_listA if any(e["id"] not in kept_ids for e in ents))
+oldSitesA = sum(1 for h, ents in site_listA if any(e["id"] in SUPERSEDE for e in ents))
 officialSitesA = sum(1 for h, ents in site_listA if all(e.get("authority") == "microsoft-official" for e in ents))
 
 # ---------- Section B: new 135 ----------
@@ -247,6 +275,8 @@ td.grp,td.auth,td.ver,td.cat{white-space:nowrap;font-size:11px;min-width:80px}
 td.title{min-width:300px;max-width:420px}td.url{min-width:260px}td.url a{color:#0078d4;word-break:break-all}
 .note{font-size:11px;color:#888;margin-top:2px;line-height:1.4}
 .v-ok{color:#107c10;font-weight:600}.v-lim{color:#ca5010}.v-err{color:#d13438;font-weight:600}
+.vbadge{display:inline-block;font-size:10px;padding:2px 7px;border-radius:8px;margin-top:4px;font-weight:600}
+.vbadge.old{background:#fde7e9;color:#a4262c;border:1px solid #f3b6ba}
 .ea{color:#ca5010;margin-left:4px}
 details.site.hide{display:none}
 """
@@ -266,6 +296,7 @@ function initPanel(panel, exportName){
       const ds=s.dataset; let ok=true;
       if(curF==='anom' && +ds.anom===0)ok=false;
       if(curF==='cut' && +ds.kept>=+ds.total)ok=false;
+      if(curF==='old' && +ds.old!==1)ok=false;
       if(curF==='ms' && +ds.official!==1)ok=false;
       if(curF==='3p' && +ds.official===1)ok=false;
       if(v && !ds.search.includes(v))ok=false;
@@ -322,6 +353,7 @@ barA = f'''<div class="bar">
   <button data-f="" class="on">全部 {hostsA} 站</button>
   <button data-f="anom">⚠ 仅看有异常 ({sum(1 for h,ents in site_listA if any(e.get("verification")!="verified" for e in ents))})</button>
   <button data-f="cut">✂ 仅看被删减过 ({cutSitesA})</button>
+  <button data-f="old">⏳ 仅看含旧代版本 ({oldSitesA})</button>
   <button data-f="ms">🏢 仅微软官方 ({officialSitesA})</button>
   <button data-f="3p">🧩 仅含第三方/社区 ({hostsA-officialSitesA})</button>
   <span style="width:1px;height:18px;background:#ccc;margin:0 4px"></span>
@@ -332,7 +364,7 @@ barA = f'''<div class="bar">
   <button class="export">📥 导出勾选 ID（0）</button>
   <span class="stat"></span>
 </div>
-<div class="legend">权威色：<span style="color:#0078d4">■ 微软官方</span> <span style="color:#0b8043">■ 外部权威</span> <span style="color:#ca5010">■ 第三方</span> <span style="color:#666">■ 社区</span> · 异常 {anomA} 条（limited / error，需人工复核）。默认勾选 = 当前 catalog 保留的 {keptA} 条。</div>'''
+<div class="legend">权威色：<span style="color:#0078d4">■ 微软官方</span> <span style="color:#0b8043">■ 外部权威</span> <span style="color:#ca5010">■ 第三方</span> <span style="color:#666">■ 社区</span> · 异常 {anomA} 条（limited / error，需人工复核）。<b>默认勾选 = 现行版 {keptA} 条</b>；另有 <b>⏳旧代 {oldA} 条</b>（Fluent 1 / WinUI 2 / React v8 / UWP，已被新代取代）默认<b>不勾</b>。设计史料（XP/Vista/Metro/NEON）与 WPF/WinForms 属并行/历史资料，照常保留。</div>'''
 
 barB = f'''<div class="bar">
   <span style="font-size:12px;color:#666">默认全部<b>未勾选</b>，勾选你要纳入的。</span>
@@ -351,7 +383,7 @@ doc = f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <style>{CSS}</style></head><body>
 <header>
 <h1>🗂 Fluent 目录 · 最终审核（最新版）<span style="font-weight:400;color:#888">  一页搞定：现有目录去留 + 新发现纳入</span></h1>
-<div class="meta">同一个审核界面，两个标签页。① 现有 789 条决定<b>去留</b>（默认勾当前保留的 365 条）；② 新发现 135 条决定<b>是否纳入</b>（默认全未勾）。各自导出一个 ID 文件给我，我严格按你的勾选重建 catalog，不擅自增删。</div>
+<div class="meta">同一个审核界面，两个标签页。① 现有 789 条决定<b>去留</b>（默认勾<b>现行版 {keptA} 条</b>，旧代 {oldA} 条默认不勾）；② 新发现 135 条决定<b>是否纳入</b>（默认全未勾）。各自导出一个 ID 文件给我，我严格按你的勾选重建 catalog，不擅自增删。</div>
 <div class="tabs">
   <button data-tab="panelA" class="on">① 现有目录去留 <span class="num">789 条 / {hostsA} 主站</span></button>
   <button data-tab="panelB">② 新发现纳入 <span class="num">135 条候选 / {hostsB} 主站（{brand_newB} 全新）</span></button>
@@ -359,7 +391,7 @@ doc = f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 </header>
 
 <div class="panel on" id="panelA">
-<div class="warn">📌 去留说明：这里是 <b>catalog.full-backup.json</b> 全量 {totalA} 条。✅保留 = 当前精简版 catalog.json 已有；✂删减 = 精简时被砍掉的。你可以勾选恢复删减条、或取消勾选移除保留条。最后导出 <code>keep-ids.txt</code>。</div>
+<div class="warn">📌 去留说明：这里是 <b>catalog.full-backup.json</b> 全量 {totalA} 条。✅保留 = 现行版本（默认勾选）；⏳旧代 = 已被新代取代（Fluent 1 / WinUI 2 / React v8 / UWP，默认<b>不勾</b>）；✂删减 = 精简时砍掉的。你会保留的 = 导出 <code>keep-ids.txt</code>。</div>
 <div style="padding:10px 14px 0"><input type="text" class="pq" placeholder="搜索：主站名 / host / 板块 / 标题 / ID / 摘要…"></div>
 {barA}
 <div class="sites">
@@ -383,5 +415,5 @@ out = Path("/workspace/fluent-catalog-audit.html")
 out.write_text(doc, encoding="utf-8")
 
 print(f"written: {out}  ({out.stat().st_size} bytes)")
-print(f"  panelA: {totalA} entries / {hostsA} hosts / kept {keptA} / anomaly {anomA} / cut-sites {cutSitesA}")
+print(f"  panelA: {totalA} entries / {hostsA} hosts / default-keep {keptA} / superseded-old {oldA} / anomaly {anomA} / cut-sites {cutSitesA}")
 print(f"  panelB: {totalB} entries / {hostsB} hosts / brand-new {brand_newB}")

@@ -1,0 +1,19 @@
+/* 全局重置：交给 Fluent 令牌决定视觉，不引入品牌色与硬编码尺寸 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: var(--fontFamilyBase, 'Segoe UI', system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+}

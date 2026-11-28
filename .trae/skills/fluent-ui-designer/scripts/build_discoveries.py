@@ -196,6 +196,82 @@ for url, title, zh, group, auth, cat, note in CANDIDATES:
     kept.append({"url": url, "title": title, "chinese_title": zh, "group": group,
                  "authority": auth, "category": cat, "note": note, "host": host(url)})
 
+# ---- GitHub official repos (round-3 deep repo sweep) ----
+GH_RAW_PATH = REF / "github-repos.raw.json"
+gh_raw = json.load(open(GH_RAW_PATH, encoding="utf-8")) if GH_RAW_PATH.exists() else {}
+# proper-case overrides for repos whose metadata fetch was rate-limited (403)
+GH_OVERRIDE = {
+    "microsoft/windows-appconsult-samples-desktopbridge": {
+        "full": "microsoft/Windows-AppConsult-Samples-DesktopBridge", "stars": "?",
+        "archived": True, "desc": "使用 Desktop Bridge 构建、打包、测试应用（MSIX）的代码示例", "lang": "C#"},
+}
+# (lowercase key, group, category, chinese_title, note)
+GH_CURATED = [
+    ("microsoft/fluentuieditabledetailslist", "react", "组件扩展", "Fluent UI DetailsList 可编辑封装", "Fluent UI React DetailsList 的就地编辑等能力封装"),
+    ("microsoft/eslint-plugin-fluentui-jsx-a11y", "react", "工具", "Fluent UI JSX 无障碍 ESLint 插件", "针对 Fluent UI v9 组件的无障碍 ESLint 规则"),
+    ("microsoft/fluentui-storybook-addons", "react", "工具", "Fluent UI React Storybook 插件", "Fluent UI React 所用的 Storybook 自定义插件"),
+    ("microsoft/microsoft-ui-reactor", "windows", "源码（实验）", "Reactor：WinUI 实验性扩展", "对 WinUI 的一组实验性扩展"),
+    ("microsoft/xamlbehaviors", "windows", "工具", "WinUI/UWP XAML Behaviors", "WinUI/UWP XAML Behaviors 官方主页"),
+    ("microsoft/xamlbehaviorswpf", "wpf", "工具", "WPF XAML Behaviors", "WPF 平台的 XAML Behaviors"),
+    ("microsoft/xaml-standard", "windows", "规范", "XAML Standard 标准原则", "推动 XAML 方言对齐的一组原则"),
+    ("microsoft/win2d", "windows", "源码", "Win2D：Windows 即时模式 2D 图形渲染", "易用的 Windows Runtime 2D 图形 API，GPU 加速，WinUI 渲染底层之一"),
+    ("dotnet/docs-maui", "platforms", "文档", ".NET MAUI 文档源仓库", ".NET MAUI 官方文档的 markdown 源"),
+    ("dotnet/maui-labs", "platforms", "源码（实验）", ".NET MAUI Labs 实验性工具", ".NET MAUI 的实验性与预发布工具"),
+    ("dotnet/microsoft.maui.graphics", "platforms", "源码（实验）", "Microsoft.Maui.Graphics 跨平台图形库", "实验性跨平台原生图形库"),
+    ("dotnet/microsoft.maui.graphics.controls", "platforms", "源码（实验）", "Maui.Graphics 绘制控件（Cupertino/Fluent/Material）", "实验性绘制控件，含 Fluent 风格"),
+    ("communitytoolkit/maui.markup", "platforms", "工具", "MAUI Markup Community Toolkit", "含 Fluent C# 扩展方法的 MAUI Markup 工具包"),
+    ("communitytoolkit/labs-windows", "windows", "工具", "Windows Community Toolkit Labs（实验/孵化控件）", "WinUI 控件与功能的实验孵化空间"),
+    ("communitytoolkit/graph-controls", "windows", "工具", "Microsoft Graph Windows 控件", "用于 Microsoft Graph 的 Windows 开发控件与帮助器"),
+    ("communitytoolkit/sceneloader", "windows", "工具", "SceneLoader：3D Composition 场景", "从 glTF 创建 3D Windows.UI.Composition.Scenes"),
+    ("microsoft/fluent-ui-react", "react", "源码（归档）", "Fluent UI React（旧版 Northstar，已归档）", "旧版高度可定制的企业级 UI 生态，已被 v9 取代"),
+    ("microsoft/fluentdarkmodekit", "platforms", "源码（归档）", "FluentDarkModeKit：iOS 深色模式回填", "为 iOS 回填深色模式的库"),
+    ("microsoft/react-native-windows-samples", "platforms", "示例", "React Native Windows/macOS 示例与模板", "面向 Windows / macOS / Surface Duo 的 RN 示例与模板"),
+    ("microsoft/react-native-winrt", "platforms", "源码", "React Native for Windows 的 WinRT 投影", "RNW 的 Windows Runtime 投影"),
+    ("microsoft/react-native-test-app", "platforms", "工具", "React Native 测试应用（RNW 等平台用）", "为所有受支持平台提供测试应用的包"),
+    ("microsoft/winappcli", "windows", "工具", "winapp CLI：Windows 应用开发命令行工具", "管理 Windows SDK、打包、生成等的单一命令行接口"),
+    ("microsoft/atlas-design", "external", "设计系统", "Atlas Design System（Microsoft Learn，基于 Fluent）", "服务于 Microsoft Learn 设计与工程团队的设计系统，基于 Fluent"),
+    ("microsoft/coreai-design-system", "external", "设计系统", "CoreAI Design System（Microsoft Foundry，基于 Fluent）", "用于 Microsoft Foundry 的设计系统，构建于 Fluent Design System 之上"),
+    ("microsoft/windows-app-rs", "windows", "源码（归档）", "Rust for Windows App SDK", "Windows App SDK 的 Rust 绑定"),
+    ("microsoft/windowsappsdkresources", "windows", "工具", "Windows App SDK MCP 资源索引", "为 Windows App SDK MCP 索引资源"),
+    ("microsoft/windowsappsdkknowledgebase", "windows", "文档（归档）", "Windows App SDK 知识库", "Windows App SDK 知识库（已归档）"),
+    ("microsoft/cascadia-code", "assets", "资产", "Cascadia Code 官方字体", "Windows 终端 / 编程等使用的官方等宽字体，含连字"),
+    ("microsoft/ai-powered-notes-winui3-sample", "windows", "示例", "AI 驱动的 WinUI 3 笔记应用示例", "展示 AI 与 WinUI 3 结合的官方示例"),
+    ("microsoft/phi3-chat-winui3-sample", "windows", "示例", "Phi-3 聊天 WinUI 3 示例", "用 WinUI 3 构建 Phi-3 聊天的官方示例"),
+    ("microsoft/nativeaotdependencyhelper", "windows", "工具", "WinUI Native AOT 依赖排查工具", "基于 WinUI 的工具，排查 .NET 项目 Native AOT 兼容性"),
+    ("microsoft/mrdesignlabs", "mixed-reality", "设计（归档）", "Mixed Reality Design Labs", "Windows Mixed Reality 设计团队的实验样本与探索"),
+    ("microsoft/mixedrealitydesignlabs_unity", "mixed-reality", "设计（归档）", "MR Design Labs Unity 工具", "MR Design Lab Unity 示例所用工具"),
+    ("microsoft/create-react-app-uifabric", "react", "模板（归档）", "Create React App + UI Fabric 启动模板", "内置 UI Fabric 的 CRA 启动模板"),
+    ("microsoft/windows-appconsult-xamlislandslab", "windows", "示例（归档）", "XAML Islands 桌面现代化实验", "用 XAML Islands 现代化桌面应用的实验"),
+    ("microsoft/windows-appconsult-samples-windowsappsdk", "windows", "示例（归档）", "Project Reunion / Windows App SDK 示例", "Project Reunion / Windows App SDK 功能示例"),
+    ("microsoft/pride", "external", "设计系统", "Microsoft Pride 设计系统", "微软开源的 Pride 设计系统"),
+    ("communitytoolkit/tooling-windows-submodule", "windows", "工具", "Community Toolkit 基础设施子模块", "Community Toolkit 基础设施，作为 tooling 子模块使用"),
+    ("communitytoolkit/design-assets", "windows", "设计资产", "Windows Community Toolkit 设计指南与模板", "WCT 的设计指南与模板资产"),
+    ("microsoft/vscode-figma-toolkit", "external", "工具（归档）", "VS Code Figma 设计工具包", "Visual Studio Code 的 Figma 设计工具包"),
+    ("microsoft/coretemplatestudio", "windows", "源码（归档）", "CoreTemplateStudio：Template Studio 核心生成库", "Windows Template Studio 与 Web Template Studio 的核心生成库"),
+    ("microsoft/vanarsdel", "windows", "示例（归档）", "VanArsdel UWP 示例应用", "VanArsdel UWP 官方示例应用"),
+    ("microsoft/windows-appconsult-blog", "external", "博客", "Windows App Consult 团队博客源", "Windows App Consult 团队博客的 markdown 源"),
+    ("microsoft/windows-appconsult-samples-uwp", "windows", "示例（归档）", "Windows App Consult UWP 示例", "App Consult 团队的 UWP 代码示例"),
+    ("microsoft/windows-appconsult-samples-desktopbridge", "windows", "示例（归档）", "Desktop Bridge（MSIX）构建打包测试示例", "使用 Desktop Bridge 构建、打包、测试应用（MSIX）的示例"),
+    ("microsoft/react-native-devblog", "platforms", "博客", "React Native 开发博客源", "React Native（含 RNW）开发博客的 markdown 源"),
+    ("microsoft/accessibility-insights-web", "external", "工具", "Accessibility Insights for Web", "微软官方无障碍测试工具的 Web 版本"),
+]
+gh_added = 0
+for key, group, cat, zh, note in GH_CURATED:
+    url = "https://github.com/" + key
+    if is_dup(url):
+        continue
+    meta = gh_raw.get(key) or GH_OVERRIDE.get(key) or {}
+    full = meta.get("full", key)
+    stars = meta.get("stars", "?")
+    archived = bool(meta.get("archived", False))
+    desc = meta.get("desc", "")
+    auth = "community" if key.startswith("communitytoolkit/") else "microsoft-official"
+    arc_tag = "（已归档）" if archived else ""
+    full_note = f"{note}。GitHub ★{stars}{arc_tag}" + (f"；{desc}" if desc else "")
+    kept.append({"url": url, "title": full, "chinese_title": zh, "group": group,
+                 "authority": auth, "category": cat, "note": full_note, "host": "github.com"})
+    gh_added += 1
+
 for i, c in enumerate(kept, 1):
     c["id"] = f"N{i:03d}"
     c["source"] = "discovery-2026-11-28"

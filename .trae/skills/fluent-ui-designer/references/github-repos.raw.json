@@ -1,0 +1,1367 @@
+{
+ "microsoft/fluentui": {
+  "full": "microsoft/fluentui",
+  "stars": 20440,
+  "archived": false,
+  "desc": "Fluent UI web represents a collection of utilities, React components, and web components for building web applications.",
+  "lang": "TypeScript"
+ },
+ "microsoft/fluentui-system-icons": {
+  "full": "microsoft/fluentui-system-icons",
+  "stars": 11017,
+  "archived": false,
+  "desc": "Fluent System Icons are a collection of familiar, friendly and modern icons from Microsoft.",
+  "lang": "HTML"
+ },
+ "microsoft/fluentui-emoji": {
+  "full": "microsoft/fluentui-emoji",
+  "stars": 10258,
+  "archived": false,
+  "desc": "A collection of familiar, friendly, and modern emoji from Microsoft",
+  "lang": "Python"
+ },
+ "microsoft/fast": {
+  "full": "microsoft/fast",
+  "stars": 9694,
+  "archived": false,
+  "desc": "The adaptive interface system for modern web experiences.",
+  "lang": "TypeScript"
+ },
+ "microsoft/fluentui-blazor": {
+  "full": "microsoft/fluentui-blazor",
+  "stars": 4861,
+  "archived": false,
+  "desc": "Microsoft Fluent UI Blazor components library. For use with ASP.NET Core Blazor applications",
+  "lang": "C#"
+ },
+ "microsoft/fluentui-react-native": {
+  "full": "microsoft/fluentui-react-native",
+  "stars": 1450,
+  "archived": false,
+  "desc": "A react-native component library that implements the Fluent Design System.",
+  "lang": "TypeScript"
+ },
+ "microsoft/fluentui-apple": {
+  "full": "microsoft/fluentui-apple",
+  "stars": 981,
+  "archived": false,
+  "desc": "UIKit and AppKit controls for building native Microsoft experiences",
+  "lang": "Swift"
+ },
+ "microsoft/fluentui-android": {
+  "full": "microsoft/fluentui-android",
+  "stars": 689,
+  "archived": false,
+  "desc": "",
+  "lang": "Kotlin"
+ },
+ "microsoft/react-native-test-app": {
+  "full": "microsoft/react-native-test-app",
+  "stars": 676,
+  "archived": false,
+  "desc": "react-native-test-app provides an app for all supported platforms as a package",
+  "lang": "TypeScript"
+ },
+ "microsoft/fluent-ui-react": {
+  "full": "microsoft/fluent-ui-react",
+  "stars": 429,
+  "archived": true,
+  "desc": "An ecosystem for building highly customizable enterprise class user interfaces.",
+  "lang": "TypeScript"
+ },
+ "microsoft/fluentui-emoji-animated": {
+  "full": "microsoft/fluentui-emoji-animated",
+  "stars": 179,
+  "archived": false,
+  "desc": "An animated collection of emoji from Microsoft.",
+  "lang": null
+ },
+ "microsoft/fluentuieditabledetailslist": {
+  "full": "microsoft/FluentUIEditableDetailsList",
+  "stars": 84,
+  "archived": false,
+  "desc": "Wrapper over Fluent UI DetailsList in React that allows in-place editability among other features",
+  "lang": "TypeScript"
+ },
+ "microsoft/fluentui-contrib": {
+  "full": "microsoft/fluentui-contrib",
+  "stars": 56,
+  "archived": false,
+  "desc": "Monorepo for contributor extension packages to Fluent UI",
+  "lang": "TypeScript"
+ },
+ "microsoft/responsible-ai-toolbox-tracker": {
+  "full": "microsoft/responsible-ai-toolbox-tracker",
+  "stars": 47,
+  "archived": true,
+  "desc": "A JupyterLab extension for tracking, managing, and comparing Responsible AI mitigations and experiments.",
+  "lang": "TypeScript"
+ },
+ "microsoft/fluentui-token-pipeline": {
+  "full": "microsoft/fluentui-token-pipeline",
+  "stars": 43,
+  "archived": true,
+  "desc": "The Fluent UI token pipeline generates source code for Fluent UI libraries.",
+  "lang": "TypeScript"
+ },
+ "microsoft/create-react-app-uifabric": {
+  "full": "microsoft/create-react-app-uifabric",
+  "stars": 43,
+  "archived": true,
+  "desc": "A Create React App based starter with UI Fabric goodness baked in",
+  "lang": "TypeScript"
+ },
+ "microsoft/eslint-plugin-fluentui-jsx-a11y": {
+  "full": "microsoft/eslint-plugin-fluentui-jsx-a11y",
+  "stars": 30,
+  "archived": true,
+  "desc": "ESLint rules for accessibility against FluentUI v9 components.",
+  "lang": "TypeScript"
+ },
+ "microsoft/fluentui-charting-contrib": {
+  "full": "microsoft/fluentui-charting-contrib",
+  "stars": 30,
+  "archived": false,
+  "desc": "Contributor tools and guides for fluentui charting library",
+  "lang": "TypeScript"
+ },
+ "microsoft/m365-renovate-config": {
+  "full": "microsoft/m365-renovate-config",
+  "stars": 18,
+  "archived": true,
+  "desc": "Moved to https://github.com/microsoft/beachball/tree/main/renovate",
+  "lang": "TypeScript"
+ },
+ "microsoft/autocomplete-search-box": {
+  "full": "microsoft/autocomplete-search-box",
+  "stars": 14,
+  "archived": true,
+  "desc": "A wrapper over fluentUI SearchBox with search suggestions",
+  "lang": "TypeScript"
+ },
+ "microsoft/powerbi-report-viewer": {
+  "full": "microsoft/powerbi-report-viewer",
+  "stars": 9,
+  "archived": true,
+  "desc": "Code base for Power BI report viewer react component  ",
+  "lang": "TypeScript"
+ },
+ "microsoft/fluentui-storybook-addons": {
+  "full": "microsoft/fluentui-storybook-addons",
+  "stars": 7,
+  "archived": true,
+  "desc": "Repository for custom addons used in Storybook for Fluent UI React",
+  "lang": "TypeScript"
+ },
+ "microsoft/dstoolkit-vitastic": {
+  "full": "microsoft/dstoolkit-vitastic",
+  "stars": 6,
+  "archived": true,
+  "desc": "The Vitastic solution accelerator provides a pre-packaged solution to build web interfaces that serve object detection m",
+  "lang": "JavaScript"
+ },
+ "microsoft/azure-ledger-explorer": {
+  "full": "microsoft/Azure-Ledger-Explorer",
+  "stars": 5,
+  "archived": false,
+  "desc": "CCF Ledger Explorer: Upload and analyze ledger files with ease.",
+  "lang": "TypeScript"
+ },
+ "microsoft/fluent-system-icons": {
+  "full": "microsoft/fluent-system-icons",
+  "stars": 4,
+  "archived": true,
+  "desc": "Deprecated repository for the Fluent System Icons engineering libraries",
+  "lang": null
+ },
+ "microsoft/coreai-design-system": {
+  "full": "microsoft/coreai-design-system",
+  "stars": 4,
+  "archived": false,
+  "desc": "The Microsoft CoreAI Design System used in Microsoft Foundry and built on top of Microsoft Fluent Design System.",
+  "lang": "TypeScript"
+ },
+ "microsoft/microsoft-ui-xaml": {
+  "full": "microsoft/microsoft-ui-xaml",
+  "stars": 8644,
+  "archived": false,
+  "desc": "WinUI: a modern UI framework with a rich set of controls and styles to build dynamic and high-performing Windows applica",
+  "lang": "C++"
+ },
+ "microsoft/winui-gallery": {
+  "full": "microsoft/WinUI-Gallery",
+  "stars": 3746,
+  "archived": false,
+  "desc": "This app demonstrates the controls available in WinUI and the Fluent Design System.",
+  "lang": "C#"
+ },
+ "microsoft/templatestudio": {
+  "full": "microsoft/TemplateStudio",
+  "stars": 2807,
+  "archived": false,
+  "desc": "Template Studio accelerates the creation of new WinUI 3, WPF, and UWP apps using a wizard-based experience.",
+  "lang": "Rich Text Format"
+ },
+ "microsoft/microsoft-ui-reactor": {
+  "full": "microsoft/microsoft-ui-reactor",
+  "stars": 953,
+  "archived": false,
+  "desc": "Reactor is an experimental set of extensions to WinUI",
+  "lang": "C#"
+ },
+ "microsoft/xamlbehaviors": {
+  "full": "microsoft/XamlBehaviors",
+  "stars": 794,
+  "archived": false,
+  "desc": "This is the official home for WinUI/UWP XAML Behaviors on GitHub.",
+  "lang": "C#"
+ },
+ "microsoft/microsoft-ui-xaml-specs": {
+  "full": "microsoft/microsoft-ui-xaml-specs",
+  "stars": 124,
+  "archived": true,
+  "desc": "API spec repository for the Windows UI Library (WinUI)",
+  "lang": null
+ },
+ "microsoft/react-native-xaml": {
+  "full": "microsoft/react-native-xaml",
+  "stars": 110,
+  "archived": true,
+  "desc": "Deprecated - no longer maintained. A React Native Windows library to use XAML / WinUI controls.",
+  "lang": "C++"
+ },
+ "microsoft/ai-powered-notes-winui3-sample": {
+  "full": "microsoft/ai-powered-notes-winui3-sample",
+  "stars": 103,
+  "archived": false,
+  "desc": "",
+  "lang": "C#"
+ },
+ "microsoft/phi3-chat-winui3-sample": {
+  "full": "microsoft/Phi3-Chat-WinUI3-Sample",
+  "stars": 49,
+  "archived": false,
+  "desc": "",
+  "lang": "C#"
+ },
+ "microsoft/nativeaotdependencyhelper": {
+  "full": "microsoft/NativeAOTDependencyHelper",
+  "stars": 45,
+  "archived": true,
+  "desc": "WinUI based tool to display NuGet dependencies and investigate potential Native AOT compatibility for .NET projects.",
+  "lang": "C#"
+ },
+ "microsoft/ignite26-brk394-building-windows-apps-with-winui-and-agents": {
+  "full": "microsoft/ignite26-BRK394-building-windows-apps-with-winui-and-agents",
+  "stars": 1,
+  "archived": false,
+  "desc": "",
+  "lang": "C#"
+ },
+ "microsoft/fluentdarkmodekit": {
+  "full": "microsoft/FluentDarkModeKit",
+  "stars": 1613,
+  "archived": true,
+  "desc": "A library for backporting Dark Mode in iOS",
+  "lang": "Swift"
+ },
+ "microsoft/fluent-xaml-theme-editor": {
+  "full": "microsoft/fluent-xaml-theme-editor",
+  "stars": 656,
+  "archived": true,
+  "desc": "The Fluent Design XAML theme editor.",
+  "lang": "C#"
+ },
+ "microsoft/fluentbit-containerd-cri-o-json-log": {
+  "full": "microsoft/fluentbit-containerd-cri-o-json-log",
+  "stars": 102,
+  "archived": true,
+  "desc": "Parsing CRI JSON logs with Fluent Bit - applies to fluentbit, kubernetes,  containerd and cri-o",
+  "lang": null
+ },
+ "microsoft/fluent-bit-azure-log-analytics": {
+  "full": "microsoft/fluent-bit-azure-log-analytics",
+  "stars": 22,
+  "archived": true,
+  "desc": "End-to-end walk through on using Fluent Bit on Kubernetes to log to Azure Log Analytics",
+  "lang": null
+ },
+ "microsoft/fluent-plugin-application-insights": {
+  "full": "microsoft/fluent-plugin-application-insights",
+  "stars": 17,
+  "archived": true,
+  "desc": "This is the fluentd output plugin for Azure Application Insights.",
+  "lang": "Ruby"
+ },
+ "microsoft/fluent-plugin-azure-storage-append-blob": {
+  "full": "microsoft/fluent-plugin-azure-storage-append-blob",
+  "stars": 10,
+  "archived": true,
+  "desc": "Fluent Plugin Azure Storage Append Blob",
+  "lang": "Ruby"
+ },
+ "microsoft/fluent-plugin-clouderametrics": {
+  "full": "microsoft/fluent-plugin-clouderametrics",
+  "stars": 7,
+  "archived": true,
+  "desc": "Fluentd plugin for Cloudera metrics",
+  "lang": "Ruby"
+ },
+ "microsoft/win2d": {
+  "full": "microsoft/Win2D",
+  "stars": 1906,
+  "archived": false,
+  "desc": "Win2D is an easy-to-use Windows Runtime API for immediate mode 2D graphics rendering with GPU acceleration. It is availa",
+  "lang": "C++"
+ },
+ "microsoft/xamlbehaviorswpf": {
+  "full": "microsoft/XamlBehaviorsWpf",
+  "stars": 915,
+  "archived": false,
+  "desc": "Home for WPF XAML Behaviors on GitHub. ",
+  "lang": "C#"
+ },
+ "microsoft/xaml-standard": {
+  "full": "microsoft/xaml-standard",
+  "stars": 802,
+  "archived": true,
+  "desc": "XAML Standard : a set of principles that drive XAML dialect alignment",
+  "lang": null
+ },
+ "microsoft/windows-appsample-customers-orders-database": {
+  "full": "microsoft/Windows-appsample-customers-orders-database",
+  "stars": 524,
+  "archived": false,
+  "desc": "This code demonstrates a working customer order database hosted on Azure, implemented in C# and XAML, and ready to form ",
+  "lang": "TSQL"
+ },
+ "microsoft/xaml-designer-extensibility": {
+  "full": "microsoft/xaml-designer-extensibility",
+  "stars": 71,
+  "archived": false,
+  "desc": "Extensibility sample code for the Visual Studio XAML Designer",
+  "lang": null
+ },
+ "microsoft/windows-appsample-xaml-hosting": {
+  "full": "microsoft/Windows-appsample-Xaml-Hosting",
+  "stars": 35,
+  "archived": true,
+  "desc": "The XAML Hosting API sample is a win32 desktop app that demonstrates assorted scenarios using the UWP Xaml hosting API.",
+  "lang": null
+ },
+ "microsoft/windows-appconsult-xamlislandslab": {
+  "full": "microsoft/Windows-AppConsult-XAMLIslandsLab",
+  "stars": 33,
+  "archived": true,
+  "desc": "Lab for modernizing Desktop app with XAML Islands.",
+  "lang": "C#"
+ },
+ "microsoft/sudokumaster-wp": {
+  "full": "microsoft/sudokumaster-wp",
+  "stars": 29,
+  "archived": true,
+  "desc": "Sudoku game developed with XAML. This example application has been developed with various technologies for several platf",
+  "lang": "C#"
+ },
+ "microsoft/unity-xaml-sample": {
+  "full": "microsoft/Unity-Xaml-Sample",
+  "stars": 23,
+  "archived": true,
+  "desc": "Unity sample project showing a XAML webview and interaction with a Unity application.",
+  "lang": "C#"
+ },
+ "microsoft/xamlislandblogpostsample": {
+  "full": "microsoft/XamlIslandBlogPostSample",
+  "stars": 22,
+  "archived": true,
+  "desc": "Sample code for Xaml Islands on Win32 ",
+  "lang": "C#"
+ },
+ "microsoft/windowsappsdk": {
+  "full": "microsoft/WindowsAppSDK",
+  "stars": 4738,
+  "archived": false,
+  "desc": "The Windows App SDK empowers all Windows desktop apps with modern Windows UI, APIs, and platform features, including bac",
+  "lang": "C++"
+ },
+ "microsoft/winappcli": {
+  "full": "microsoft/winappCli",
+  "stars": 1399,
+  "archived": false,
+  "desc": "winapp, the Windows App Development CLI, is a single command-line interface for managing Windows SDKs, packaging, genera",
+  "lang": "C#"
+ },
+ "microsoft/windowscompositionsamples": {
+  "full": "microsoft/WindowsCompositionSamples",
+  "stars": 1122,
+  "archived": true,
+  "desc": "The Windows Composition Samples have moved here: https://github.com/microsoft/WindowsAppSDK-Samples/tree/main/Samples/Sc",
+  "lang": "C#"
+ },
+ "microsoft/windowsappsdk-samples": {
+  "full": "microsoft/WindowsAppSDK-Samples",
+  "stars": 1037,
+  "archived": false,
+  "desc": "Feature samples for the Windows App SDK",
+  "lang": "PowerShell"
+ },
+ "microsoft/windows-app-rs": {
+  "full": "microsoft/windows-app-rs",
+  "stars": 231,
+  "archived": true,
+  "desc": "Rust for the Windows App SDK",
+  "lang": "Rust"
+ },
+ "microsoft/winsdkfb": {
+  "full": "microsoft/winsdkfb",
+  "stars": 177,
+  "archived": true,
+  "desc": "The Windows SDK for Facebook allows developers to provide Facebook integration for Windows Apps.",
+  "lang": "C++"
+ },
+ "microsoft/windowsappsdkresources": {
+  "full": "microsoft/WindowsAppSdkResources",
+  "stars": 6,
+  "archived": false,
+  "desc": "Indexing resources for the Windows App SDK mcp.",
+  "lang": "C#"
+ },
+ "microsoft/windows-appconsult-samples-windowsappsdk": {
+  "full": "microsoft/Windows-AppConsult-Samples-WindowsAppSdk",
+  "stars": 4,
+  "archived": true,
+  "desc": "Project Reunion Samples https://aka.ms/ProjectReunion",
+  "lang": "C#"
+ },
+ "microsoft/windowsappsdkspecs": {
+  "full": "microsoft/WindowsAppSdkSpecs",
+  "stars": 2,
+  "archived": false,
+  "desc": "Indexing the specs of WindowsAppSDK",
+  "lang": "Shell"
+ },
+ "microsoft/windowsappsdkknowledgebase": {
+  "full": "microsoft/WindowsAppSdkKnowledgeBase",
+  "stars": 2,
+  "archived": true,
+  "desc": "",
+  "lang": null
+ },
+ "microsoft/build26-dem345-from-prompt-to-app-build-ai-powered-apps-on-windows": {
+  "full": "microsoft/Build26-DEM345-from-prompt-to-app-build-ai-powered-apps-on-windows",
+  "stars": 2,
+  "archived": true,
+  "desc": "Demo resources for building Windows apps by iterating with agents, then adding production integrations — Windows App SDK",
+  "lang": "C#"
+ },
+ "communitytoolkit/windowscommunitytoolkit": {
+  "full": "CommunityToolkit/WindowsCommunityToolkit",
+  "stars": 6052,
+  "archived": true,
+  "desc": "ARCHIVE - New Repo: https://aka.ms/toolkit/windows",
+  "lang": "C#"
+ },
+ "communitytoolkit/windows": {
+  "full": "CommunityToolkit/Windows",
+  "stars": 1092,
+  "archived": false,
+  "desc": "Collection of controls, helpers and extension for WinUI 2, WinUI 3, and Uno Platform developers. Simplifies and demonstr",
+  "lang": "C#"
+ },
+ "communitytoolkit/lottie-windows": {
+  "full": "CommunityToolkit/Lottie-Windows",
+  "stars": 724,
+  "archived": false,
+  "desc": "Lottie-Windows is a library (and related tools) for rendering Lottie animations on Windows 10 and Windows 11. ",
+  "lang": "C#"
+ },
+ "communitytoolkit/labs-windows": {
+  "full": "CommunityToolkit/Labs-Windows",
+  "stars": 488,
+  "archived": false,
+  "desc": "A space to collaborate and engineer solutions from the prototyping stage all the way through polished finalized componen",
+  "lang": "C#"
+ },
+ "communitytoolkit/graph-controls": {
+  "full": "CommunityToolkit/Graph-Controls",
+  "stars": 156,
+  "archived": false,
+  "desc": "Set of Helpers and Controls for Windows development using the Microsoft Graph.",
+  "lang": "C#"
+ },
+ "communitytoolkit/tooling-windows-submodule": {
+  "full": "CommunityToolkit/Tooling-Windows-Submodule",
+  "stars": 57,
+  "archived": false,
+  "desc": "Community Toolkit infrastructure for use as a submodule 'tooling' directory in other repositories.",
+  "lang": "C#"
+ },
+ "communitytoolkit/sceneloader": {
+  "full": "CommunityToolkit/SceneLoader",
+  "stars": 40,
+  "archived": false,
+  "desc": "A library for creating 3D Windows.UI.Composition.Scenes from glTF.",
+  "lang": "C#"
+ },
+ "communitytoolkit/sample-tabview-tearoff": {
+  "full": "CommunityToolkit/Sample-TabView-TearOff",
+  "stars": 27,
+  "archived": true,
+  "desc": "Sample demonstrating using the TabView UWP control in the Windows Community Toolkit and Windows Template Studio's Multip",
+  "lang": "C#"
+ },
+ "communitytoolkit/sample-graph-contosonotes": {
+  "full": "CommunityToolkit/Sample-Graph-ContosoNotes",
+  "stars": 15,
+  "archived": false,
+  "desc": "A simple note taking app infused with the power of Microsoft Graph and built with the Windows Community Toolkit!",
+  "lang": "C#"
+ },
+ "communitytoolkit/design-assets": {
+  "full": "CommunityToolkit/design-assets",
+  "stars": 12,
+  "archived": false,
+  "desc": "Windows Community Toolkit design guide and templates",
+  "lang": null
+ },
+ "communitytoolkit/announcements": {
+  "full": "CommunityToolkit/announcements",
+  "stars": 11,
+  "archived": false,
+  "desc": "Subscribe to this repo to be notified of Announcements and changes in the Windows Community Toolkit",
+  "lang": null
+ },
+ "communitytoolkit/pwawindowshelpers": {
+  "full": "CommunityToolkit/PWAWindowsHelpers",
+  "stars": 9,
+  "archived": true,
+  "desc": "Helpers for Progressive Windows Apps running on Windows",
+  "lang": "JavaScript"
+ },
+ "communitytoolkit/windowscommunitytoolkit-wiki": {
+  "full": "CommunityToolkit/WindowsCommunityToolkit-wiki",
+  "stars": 8,
+  "archived": false,
+  "desc": "Wiki fork for main WindowsCommunityToolkit repo with project Documentation and Guidance",
+  "lang": null
+ },
+ "communitytoolkit/sample-windows-cppwinrt": {
+  "full": "CommunityToolkit/Sample-Windows-CppWinRT",
+  "stars": 8,
+  "archived": false,
+  "desc": "Sample which demonstrates using the Windows Community Toolkit within a C++/WinRT UWP application",
+  "lang": "C++"
+ },
+ "communitytoolkit/maui": {
+  "full": "CommunityToolkit/Maui",
+  "stars": 2710,
+  "archived": false,
+  "desc": "The .NET MAUI Community Toolkit is a community-created library that contains .NET MAUI Extensions, Advanced UI/UX Contro",
+  "lang": "C#"
+ },
+ "communitytoolkit/maui.markup": {
+  "full": "CommunityToolkit/Maui.Markup",
+  "stars": 596,
+  "archived": false,
+  "desc": "The .NET MAUI Markup Community Toolkit is a community-created library that contains Fluent C# Extension Methods to easil",
+  "lang": "C#"
+ },
+ "communitytoolkit/maui.nativelibraryinterop": {
+  "full": "CommunityToolkit/Maui.NativeLibraryInterop",
+  "stars": 250,
+  "archived": false,
+  "desc": "Maui.NativeLibraryInterop is a community-created library of binding samples to help .NET MAUI developers interop with na",
+  "lang": "C#"
+ },
+ "dotnet/maui": {
+  "full": "dotnet/maui",
+  "stars": 23319,
+  "archived": false,
+  "desc": ".NET MAUI is the .NET Multi-platform App UI, a framework for building native device applications spanning mobile, tablet",
+  "lang": "C#"
+ },
+ "dotnet/maui-samples": {
+  "full": "dotnet/maui-samples",
+  "stars": 3665,
+  "archived": false,
+  "desc": "Samples for .NET Multi-Platform App UI (.NET MAUI)",
+  "lang": "C#"
+ },
+ "dotnet/microsoft.maui.graphics": {
+  "full": "dotnet/Microsoft.Maui.Graphics",
+  "stars": 681,
+  "archived": true,
+  "desc": "An experimental cross-platform native graphics library.",
+  "lang": "C#"
+ },
+ "dotnet/microsoft.maui.graphics.controls": {
+  "full": "dotnet/Microsoft.Maui.Graphics.Controls",
+  "stars": 663,
+  "archived": true,
+  "desc": "Experimental Microsoft.Maui.Graphics.Controls - Build drawn controls (Cupertino, Fluent and Material)",
+  "lang": "C#"
+ },
+ "dotnet/docs-maui": {
+  "full": "dotnet/docs-maui",
+  "stars": 283,
+  "archived": false,
+  "desc": "This repository contains documentation for .NET Multi-platform App UI (MAUI).",
+  "lang": null
+ },
+ "dotnet/maui-labs": {
+  "full": "dotnet/maui-labs",
+  "stars": 243,
+  "archived": false,
+  "desc": "Experimental and pre-release tools for .NET MAUI",
+  "lang": "C#"
+ },
+ "dotnet/xcsync": {
+  "full": "dotnet/xcsync",
+  "stars": 25,
+  "archived": false,
+  "desc": "xcsync is designed to provide .NET developers with improved support for editing Apple specific files for MAUI and .NET f",
+  "lang": "C#"
+ },
+ "dotnet/dotnet-maui-api-docs": {
+  "full": "dotnet/dotnet-maui-api-docs",
+  "stars": 22,
+  "archived": false,
+  "desc": ".NET Multi-platform App UI (.NET MAUI) reference documentation.",
+  "lang": null
+ },
+ "microsoft/react-native-windows": {
+  "full": "microsoft/react-native-windows",
+  "stars": 17387,
+  "archived": false,
+  "desc": "A framework for building native Windows apps with React.",
+  "lang": "C++"
+ },
+ "microsoft/react-native-windows-samples": {
+  "full": "microsoft/react-native-windows-samples",
+  "stars": 543,
+  "archived": false,
+  "desc": "A repository showcasing React Native samples and templates for Windows, macOS, and Surface Duo.",
+  "lang": "JavaScript"
+ },
+ "microsoft/react-native-winrt": {
+  "full": "microsoft/react-native-winrt",
+  "stars": 99,
+  "archived": false,
+  "desc": "Windows Runtime projection for React Native for Windows",
+  "lang": "C++"
+ },
+ "microsoft/cascadia-code": {
+  "full": "microsoft/cascadia-code",
+  "stars": 27976,
+  "archived": false,
+  "desc": "This is a fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and fe",
+  "lang": "Python"
+ },
+ "microsoft/mcp-for-beginners": {
+  "full": "microsoft/mcp-for-beginners",
+  "stars": 17753,
+  "archived": false,
+  "desc": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-langua",
+  "lang": "Jupyter Notebook"
+ },
+ "microsoft/cpprestsdk": {
+  "full": "microsoft/cpprestsdk",
+  "stars": 8244,
+  "archived": true,
+  "desc": "The C++ REST SDK is a Microsoft project for cloud-based client-server communication in native code using a modern asynch",
+  "lang": "C++"
+ },
+ "microsoft/bosquelanguage": {
+  "full": "microsoft/BosqueLanguage",
+  "stars": 5194,
+  "archived": true,
+  "desc": "The Bosque programming language is an experiment in regularized design for a machine assisted rapid and reliable softwar",
+  "lang": "TypeScript"
+ },
+ "microsoft/visualstudiouninstaller": {
+  "full": "microsoft/VisualStudioUninstaller",
+  "stars": 3949,
+  "archived": true,
+  "desc": "Visual Studio Uninstallation sometimes can be unreliable and often leave out a lot of unwanted artifacts. Visual Studio ",
+  "lang": "C#"
+ },
+ "microsoft/ontology-playground": {
+  "full": "microsoft/Ontology-Playground",
+  "stars": 3113,
+  "archived": false,
+  "desc": "Free, open-source web app for learning about ontologies and Microsoft Fabric IQ. Explore a catalogue of pre-built ontolo",
+  "lang": "TypeScript"
+ },
+ "microsoft/edgeai-for-beginners": {
+  "full": "microsoft/edgeai-for-beginners",
+  "stars": 1919,
+  "archived": false,
+  "desc": "This course is designed to guide beginners through the exciting world of Edge AI, covering fundamental concepts, popular",
+  "lang": "Jupyter Notebook"
+ },
+ "microsoft/mattergen": {
+  "full": "microsoft/mattergen",
+  "stars": 1873,
+  "archived": false,
+  "desc": "Official implementation of MatterGen -- a generative model for inorganic materials design across the periodic table that",
+  "lang": "Python"
+ },
+ "microsoft/shaderconductor": {
+  "full": "microsoft/ShaderConductor",
+  "stars": 1835,
+  "archived": true,
+  "desc": "ShaderConductor is a tool designed for cross-compiling HLSL to other shading languages",
+  "lang": "C++"
+ },
+ "microsoft/prompty": {
+  "full": "microsoft/prompty",
+  "stars": 1289,
+  "archived": false,
+  "desc": "Prompty makes it easy to create, manage, debug, and evaluate LLM prompts for your AI applications.  Prompty is an asset ",
+  "lang": "Rust"
+ },
+ "microsoft/tora": {
+  "full": "microsoft/ToRA",
+  "stars": 1125,
+  "archived": false,
+  "desc": "ToRA is a series of Tool-integrated Reasoning LLM Agents designed to solve challenging mathematical reasoning problems b",
+  "lang": "Python"
+ },
+ "microsoft/aiopslab": {
+  "full": "microsoft/AIOpsLab",
+  "stars": 1041,
+  "archived": false,
+  "desc": "A holistic framework to enable the design, development, and evaluation of autonomous AIOps agents.",
+  "lang": "Python"
+ },
+ "microsoft/tolerant-php-parser": {
+  "full": "microsoft/tolerant-php-parser",
+  "stars": 894,
+  "archived": false,
+  "desc": "An early-stage PHP parser designed for IDE usage scenarios.",
+  "lang": "PHP"
+ },
+ "microsoft/agenticai-design-patterns": {
+  "full": "microsoft/agenticai-design-patterns",
+  "stars": 699,
+  "archived": false,
+  "desc": "",
+  "lang": "Python"
+ },
+ "microsoft/deepvideodiscovery": {
+  "full": "microsoft/DeepVideoDiscovery",
+  "stars": 430,
+  "archived": false,
+  "desc": "**Deep Video Discovery (DVD)** is a deep-research style question answering agent designed for understanding extra-long v",
+  "lang": "Python"
+ },
+ "microsoft/powercat-creator-kit": {
+  "full": "microsoft/powercat-creator-kit",
+  "stars": 408,
+  "archived": false,
+  "desc": "This toolkit helps create well-designed Power App experiences on the web & mobile. It contains a component library; PCF ",
+  "lang": "CSS"
+ },
+ "microsoft/mixedrealitydesignlabs_unity": {
+  "full": "microsoft/MixedRealityDesignLabs_Unity",
+  "stars": 407,
+  "archived": true,
+  "desc": "Mixed Reality Design Labs share experimental samples, explorations and learning from Windows Mixed Reality Design group.",
+  "lang": null
+ },
+ "microsoft/injectorppforrust": {
+  "full": "microsoft/injectorppforrust",
+  "stars": 403,
+  "archived": false,
+  "desc": "Injectorpp is a powerful tool designed to facilitate the writing of unit tests without the need to introduce traits sole",
+  "lang": "Rust"
+ },
+ "microsoft/relation-aware-global-attention-networks": {
+  "full": "microsoft/Relation-Aware-Global-Attention-Networks",
+  "stars": 376,
+  "archived": false,
+  "desc": "We design an effective Relation-Aware Global Attention (RGA) module for CNNs to globally infer the attention. ",
+  "lang": "Python"
+ },
+ "microsoft/godot-csharp-essentials": {
+  "full": "microsoft/godot-csharp-essentials",
+  "stars": 367,
+  "archived": false,
+  "desc": "This repository hosts course material designed for C# developers who want to learn game development using the Godot Engi",
+  "lang": "C#"
+ },
+ "microsoft/rag-experiment-accelerator": {
+  "full": "microsoft/rag-experiment-accelerator",
+  "stars": 319,
+  "archived": false,
+  "desc": "The RAG Experiment Accelerator is a versatile tool designed to expedite and facilitate the process of conducting experim",
+  "lang": "Python"
+ },
+ "microsoft/libhttpclient": {
+  "full": "microsoft/libHttpClient",
+  "stars": 299,
+  "archived": false,
+  "desc": "libHttpClient provides a platform abstraction layer for HTTP and WebSocket, and is designed for use by the Microsoft Xbo",
+  "lang": "C++"
+ },
+ "microsoft/industry": {
+  "full": "microsoft/industry",
+  "stars": 268,
+  "archived": true,
+  "desc": "This repository provides holistic architecture design and reference implementation for industry cloud based on proven su",
+  "lang": "Bicep"
+ },
+ "microsoft/fost": {
+  "full": "microsoft/FOST",
+  "stars": 263,
+  "archived": true,
+  "desc": "FOST is a general forecasting tool, which demonstrate our experience and advanced technology in practical forecasting do",
+  "lang": "Python"
+ },
+ "microsoft/qsharp-language": {
+  "full": "microsoft/qsharp-language",
+  "stars": 249,
+  "archived": true,
+  "desc": "Official repository for design of the quantum programming language Q# and its core libraries",
+  "lang": "ANTLR"
+ },
+ "microsoft/join-dev-design": {
+  "full": "microsoft/join-dev-design",
+  "stars": 244,
+  "archived": true,
+  "desc": "❗️ Join Microsoft Developer Design",
+  "lang": "JavaScript"
+ },
+ "microsoft/vscode-figma-toolkit": {
+  "full": "microsoft/vscode-figma-toolkit",
+  "stars": 239,
+  "archived": true,
+  "desc": " A Figma design toolkit for Visual Studio Code",
+  "lang": "Shell"
+ },
+ "microsoft/alguidelines": {
+  "full": "microsoft/alguidelines",
+  "stars": 211,
+  "archived": false,
+  "desc": "Best Practices and Design Patterns for the AL Language",
+  "lang": "SCSS"
+ },
+ "microsoft/copilot-metrics-dashboard": {
+  "full": "microsoft/copilot-metrics-dashboard",
+  "stars": 203,
+  "archived": true,
+  "desc": "The GitHub Copilot Metrics Dashboard is a solution accelerator designed to visualize metrics from GitHub Copilot using t",
+  "lang": "TypeScript"
+ },
+ "microsoft/app-innovation-workshop": {
+  "full": "microsoft/app-innovation-workshop",
+  "stars": 202,
+  "archived": true,
+  "desc": "Hands-on workshop designed to help you learn Azure, Mobile & AI",
+  "lang": "C#"
+ },
+ "microsoft/azd-for-beginners": {
+  "full": "microsoft/AZD-for-beginners",
+  "stars": 200,
+  "archived": false,
+  "desc": " Welcome to the comprehensive guide for Azure Developer CLI (azd)! This repository is designed to help developers at all",
+  "lang": "CSS"
+ },
+ "microsoft/intune-my-macs": {
+  "full": "microsoft/intune-my-macs",
+  "stars": 192,
+  "archived": true,
+  "desc": "intune-my-macs is an automation project designed to quickly and simply configure your Microsoft Intune environment for m",
+  "lang": "PowerShell"
+ },
+ "microsoft/pride": {
+  "full": "microsoft/Pride",
+  "stars": 188,
+  "archived": false,
+  "desc": "Open source Pride design system",
+  "lang": null
+ },
+ "microsoft/pqcrypto-lweke": {
+  "full": "microsoft/PQCrypto-LWEKE",
+  "stars": 169,
+  "archived": false,
+  "desc": "FrodoKEM: Learning with Errors Key Encapsulation. FrodoKEM is a family of key-encapsulation mechanisms that are designed",
+  "lang": "C"
+ },
+ "microsoft/agenticcookbook": {
+  "full": "microsoft/AgenticCookBook",
+  "stars": 162,
+  "archived": false,
+  "desc": "The “Agentic Cookbook for Generative AI Agent usage” is a comprehensive guide designed to empower users with the knowled",
+  "lang": "Python"
+ },
+ "microsoft/azure-sql-tips": {
+  "full": "microsoft/azure-sql-tips",
+  "stars": 157,
+  "archived": false,
+  "desc": "A T-SQL script for improving database configuration and design in Azure SQL DB.",
+  "lang": "TSQL"
+ },
+ "microsoft/smartplay": {
+  "full": "microsoft/SmartPlay",
+  "stars": 145,
+  "archived": true,
+  "desc": "SmartPlay is a benchmark for Large Language Models (LLMs). Uses a variety of games to test various important LLM capabil",
+  "lang": "Python"
+ },
+ "microsoft/modernize-your-code-solution-accelerator": {
+  "full": "microsoft/Modernize-your-code-solution-accelerator",
+  "stars": 142,
+  "archived": false,
+  "desc": "Designed to help customers transition their SQL queries to new environments quickly and efficiently. This accelerator is",
+  "lang": "Python"
+ },
+ "microsoft/elevation": {
+  "full": "microsoft/Elevation",
+  "stars": 141,
+  "archived": true,
+  "desc": "End-to-end guide design for CRISPR/Cas9 with machine learning",
+  "lang": "Jupyter Notebook"
+ },
+ "microsoft/virtualclient": {
+  "full": "microsoft/VirtualClient",
+  "stars": 129,
+  "archived": false,
+  "desc": "Benchmarking and monitoring automation, designed for cloud, built with .NET.",
+  "lang": "C#"
+ },
+ "microsoft/promptkit": {
+  "full": "microsoft/PromptKit",
+  "stars": 115,
+  "archived": false,
+  "desc": "Agentic prompts are the most important code you're not engineering. PromptKit fixes that — composable, version-controlle",
+  "lang": "JavaScript"
+ },
+ "microsoft/power-cat-tools": {
+  "full": "microsoft/Power-CAT-Tools",
+  "stars": 110,
+  "archived": false,
+  "desc": "The Power CAT Tools is your ultimate companion for enhancing the development experience within the Power Platform. This ",
+  "lang": "C#"
+ },
+ "microsoft/kanagawa": {
+  "full": "microsoft/kanagawa",
+  "stars": 108,
+  "archived": false,
+  "desc": "High level synthesis language for hardware design",
+  "lang": "C++"
+ },
+ "microsoft/tilecode": {
+  "full": "microsoft/tilecode",
+  "stars": 107,
+  "archived": true,
+  "desc": "Design, Code and Play Games on MakeCode Arcade Devices",
+  "lang": "TypeScript"
+ },
+ "microsoft/internet-of-things-event-learning-path": {
+  "full": "microsoft/Internet-of-Things-Event-Learning-Path",
+  "stars": 105,
+  "archived": true,
+  "desc": "The Internet of Things Event Learning Path is designed for Solution Architects, Business Decision Makers, and Developmen",
+  "lang": null
+ },
+ "microsoft/paris": {
+  "full": "microsoft/paris",
+  "stars": 104,
+  "archived": true,
+  "desc": "TypeScript library for implementing Domain-Driven Design in web apps",
+  "lang": "TypeScript"
+ },
+ "microsoft/lst-bench": {
+  "full": "microsoft/lst-bench",
+  "stars": 93,
+  "archived": false,
+  "desc": "LST-Bench is a framework that allows users to run benchmarks specifically designed for evaluating Log-Structured Tables ",
+  "lang": "Java"
+ },
+ "microsoft/templates-for-power-platform": {
+  "full": "microsoft/Templates-for-Power-Platform",
+  "stars": 86,
+  "archived": true,
+  "desc": "Solutions designed to expedite the implementation of Power Platform within large-scale enterprises.",
+  "lang": "C#"
+ },
+ "microsoft/atlas-design": {
+  "full": "microsoft/atlas-design",
+  "stars": 80,
+  "archived": false,
+  "desc": "Atlas Design System serves the Microsoft Learn design & engineering teams. We are a CSS-first design system that aspires",
+  "lang": "TypeScript"
+ },
+ "microsoft/dsb": {
+  "full": "microsoft/dsb",
+  "stars": 78,
+  "archived": false,
+  "desc": "The DSB benchmark is designed for evaluating both workloaddriven and traditional database systems on modern decision sup",
+  "lang": "C"
+ },
+ "microsoft/winforms-designer-extensibility": {
+  "full": "microsoft/winforms-designer-extensibility",
+  "stars": 77,
+  "archived": false,
+  "desc": "",
+  "lang": "C#"
+ },
+ "microsoft/mrdesignlabs": {
+  "full": "microsoft/MRDesignLabs",
+  "stars": 67,
+  "archived": true,
+  "desc": "Mixed Reality Design Labs share experimental samples, explorations and learning from Windows Mixed Reality Design group.",
+  "lang": "C#"
+ },
+ "microsoft/mofdiff": {
+  "full": "microsoft/MOFDiff",
+  "stars": 65,
+  "archived": false,
+  "desc": "Coarse-grained Diffusion for Metal-Organic Framework Design",
+  "lang": "Python"
+ },
+ "microsoft/viseval": {
+  "full": "microsoft/VisEval",
+  "stars": 62,
+  "archived": false,
+  "desc": "A benchmark designed to evaluate visualization generation methods.",
+  "lang": "Python"
+ },
+ "microsoft/mrdesignlabs_unity_tools": {
+  "full": "microsoft/MRDesignLabs_Unity_Tools",
+  "stars": 62,
+  "archived": true,
+  "desc": "This repository contains the tools leveraged for our Mixed Reality Design Lab examples in Unity.",
+  "lang": "C#"
+ },
+ "microsoft/agent365-devtools": {
+  "full": "microsoft/Agent365-devTools",
+  "stars": 61,
+  "archived": false,
+  "desc": "The Microsoft Agent 365 DevTools CLI is a command-line interface tool designed to streamline the development, deployment",
+  "lang": "C#"
+ },
+ "microsoft/cosmicbeats-simulator": {
+  "full": "microsoft/CosmicBeats-Simulator",
+  "stars": 59,
+  "archived": false,
+  "desc": "A space simulation platform that caters to individuals with diverse research interests, including networking, AI, comput",
+  "lang": "Python"
+ },
+ "microsoft/pxt-arcade-hardware-designs": {
+  "full": "microsoft/pxt-arcade-hardware-designs",
+  "stars": 50,
+  "archived": false,
+  "desc": "Hardware reference designs for boards that work with the MakeCode Arcade programming system (see http://arcade.makecode.",
+  "lang": null
+ },
+ "microsoft/aiforearth-api-platform": {
+  "full": "microsoft/AIforEarth-API-Platform",
+  "stars": 49,
+  "archived": true,
+  "desc": "The AI for Earth API Platform is a distributed infrastructure designed to provide a secure, scalable, and customizable A",
+  "lang": "Shell"
+ },
+ "microsoft/opentypedesignvariationaxistags": {
+  "full": "microsoft/OpenTypeDesignVariationAxisTags",
+  "stars": 46,
+  "archived": false,
+  "desc": "Repo for discussion and review of proposals for registration of OpenType design-variation axis tags.",
+  "lang": null
+ },
+ "microsoft/gpt4vision-robot-manipulation-prompts": {
+  "full": "microsoft/GPT4Vision-Robot-Manipulation-Prompts",
+  "stars": 46,
+  "archived": false,
+  "desc": "This repository provides the sample code designed to interpret human demonstration videos and convert them into high-lev",
+  "lang": "Python"
+ },
+ "microsoft/fastrdfstore": {
+  "full": "microsoft/FastRDFStore",
+  "stars": 44,
+  "archived": true,
+  "desc": "The MSR FastRDFStore Package is designed for creating an in-memory index of RDF triples, implemented as a WCF service in",
+  "lang": "C#"
+ },
+ "microsoft/rhobotics": {
+  "full": "microsoft/rhobotics",
+  "stars": 39,
+  "archived": false,
+  "desc": "Repository for Rho, a family of 5B VLA models designed for efficient task adaptation",
+  "lang": "Python"
+ },
+ "microsoft/essex-toolkit": {
+  "full": "microsoft/essex-toolkit",
+  "stars": 37,
+  "archived": false,
+  "desc": "Provides a set of useful tools, utilities, reusable components, and React hooks that are designed to capture common comp",
+  "lang": "Python"
+ },
+ "microsoft/sdndiagnostics": {
+  "full": "microsoft/SdnDiagnostics",
+  "stars": 34,
+  "archived": false,
+  "desc": "SdnDiagnostics is a PowerShell module that is designed to simplify the diagnostic troubleshooting and data collection pr",
+  "lang": "PowerShell"
+ },
+ "microsoft/rats": {
+  "full": "microsoft/rats",
+  "stars": 34,
+  "archived": false,
+  "desc": "Rats is a collection of tools to help researchers define and run experiments. It is designed to be a modular and extensi",
+  "lang": "Python"
+ },
+ "microsoft/release-manager-assistant": {
+  "full": "microsoft/release-manager-assistant",
+  "stars": 29,
+  "archived": false,
+  "desc": "The Release Manager Assistant (RMA) is an AI-powered solution accelerator that enhances the software release process by ",
+  "lang": "Python"
+ },
+ "microsoft/design-to-code": {
+  "full": "microsoft/design-to-code",
+  "stars": 28,
+  "archived": true,
+  "desc": "A system of development tools, and utilities used à la carte or as a suite to build enterprise-grade websites and applic",
+  "lang": "TypeScript"
+ },
+ "microsoft/taco-team-build": {
+  "full": "microsoft/taco-team-build",
+  "stars": 27,
+  "archived": true,
+  "desc": "taco-team-build is a node module designed to avoid common pitfalls when building Cordova apps in a Team or Continuous In",
+  "lang": "JavaScript"
+ },
+ "microsoft/bizgeneval": {
+  "full": "microsoft/BizGenEval",
+  "stars": 27,
+  "archived": false,
+  "desc": "Bridging the gap between image generation and real-world design: a benchmark for structured, multi-constraint commercial",
+  "lang": "Python"
+ },
+ "microsoft/soc": {
+  "full": "microsoft/SOC",
+  "stars": 26,
+  "archived": false,
+  "desc": "The Microsoft Student Security Operations Center (SOC) Toolkit is designed to equip facilitators with everything needed ",
+  "lang": "JavaScript"
+ },
+ "microsoft/diner-wp": {
+  "full": "microsoft/diner-wp",
+  "stars": 26,
+  "archived": true,
+  "desc": "The Diner example application demonstrates how to build simple, catalog-type application, for Windows Phone based on loc",
+  "lang": "C#"
+ },
+ "microsoft/elem2design": {
+  "full": "microsoft/elem2design",
+  "stars": 25,
+  "archived": false,
+  "desc": "",
+  "lang": "Python"
+ },
+ "microsoft/metaopt": {
+  "full": "microsoft/MetaOpt",
+  "stars": 24,
+  "archived": false,
+  "desc": "MetaOpt: Towards efficient heuristic design with quantifiable and confident performance",
+  "lang": "Jupyter Notebook"
+ },
+ "microsoft/fabricrtiworkshop": {
+  "full": "microsoft/FabricRTIWorkshop",
+  "stars": 22,
+  "archived": false,
+  "desc": "How to build a Medallion design pattern using Fabric Real-Time Intelligence",
+  "lang": "Jupyter Notebook"
+ },
+ "microsoft/common-design-principles-for-a-hub-and-spoke-vnet-archiecture": {
+  "full": "microsoft/Common-Design-Principles-for-a-Hub-and-Spoke-VNET-Archiecture",
+  "stars": 19,
+  "archived": true,
+  "desc": "Learn how to design a Hub and Spoke VNET architecture for Azure.",
+  "lang": null
+ },
+ "microsoft/gesturebotdesignkit": {
+  "full": "microsoft/gestureBotDesignKit",
+  "stars": 18,
+  "archived": false,
+  "desc": "Build and program your own desktop companion robot that performs gestures while it renders text phrases as speech.  ",
+  "lang": "JavaScript"
+ },
+ "microsoft/ai-freezer-monitor": {
+  "full": "microsoft/ai-freezer-monitor",
+  "stars": 17,
+  "archived": true,
+  "desc": "ESP32 Temperature monitor designed to work in ULT freezers.",
+  "lang": "Jupyter Notebook"
+ },
+ "microsoft/msrgamut": {
+  "full": "microsoft/msrgamut",
+  "stars": 17,
+  "archived": false,
+  "desc": "MSR Gamut: A Design Probe to Understand How Data Scientists Understand Machine Learning Models",
+  "lang": "TypeScript"
+ },
+ "microsoft/rural-crowdsourcing-toolkit": {
+  "full": "microsoft/rural-crowdsourcing-toolkit",
+  "stars": 16,
+  "archived": true,
+  "desc": "This repository provides code for a crowdsourcing platform that is specifically designed to be inclusive of users from l",
+  "lang": "TypeScript"
+ },
+ "microsoft/build26-brk223-from-rows-to-reasoning-designing-databases-for-ai-apps-and-agents": {
+  "full": "microsoft/Build26-BRK223-from-rows-to-reasoning-designing-databases-for-ai-apps-and-agents",
+  "stars": 15,
+  "archived": true,
+  "desc": "Demo-rich session resources covering SQL Database, Azure Cosmos DB, and Azure HorizonDB innovations for building AI apps",
+  "lang": "PowerShell"
+ },
+ "microsoft/devbench": {
+  "full": "microsoft/devbench",
+  "stars": 15,
+  "archived": false,
+  "desc": "This synthetic benchmark dataset is designed to evaluate models based on features extracted from user telemetry data.",
+  "lang": "Python"
+ },
+ "microsoft/execoder": {
+  "full": "microsoft/ExeCoder",
+  "stars": 15,
+  "archived": false,
+  "desc": "Train an LLM specifically designed for code translation, aimed at utilizing executability representations such as functi",
+  "lang": "Python"
+ },
+ "microsoft/saasapp-contososhopkeeper": {
+  "full": "microsoft/SaaSApp-ContosoShopkeeper",
+  "stars": 14,
+  "archived": true,
+  "desc": "The focus of this quick start is on leveraging Elastic Pools and understanding how the support the backend for a SaaS ap",
+  "lang": null
+ },
+ "microsoft/gov-datamodels": {
+  "full": "microsoft/gov-datamodels",
+  "stars": 13,
+  "archived": false,
+  "desc": "Standardized, reusable Dataverse data models tailored for government use cases. Includes entity definitions, relationshi",
+  "lang": "PowerShell"
+ },
+ "microsoft/securedesignstudio": {
+  "full": "microsoft/SecureDesignStudio",
+  "stars": 12,
+  "archived": false,
+  "desc": "Privacy and Security Design tool",
+  "lang": "TypeScript"
+ },
+ "microsoft/dstoolkit-brainstormer": {
+  "full": "microsoft/dstoolkit-brainstormer",
+  "stars": 12,
+  "archived": true,
+  "desc": "Brainstormer is based on OpenAI models to bridge the gap between client-specific business challenges and tangible use ca",
+  "lang": "HTML"
+ },
+ "microsoft/co-bed": {
+  "full": "microsoft/co-bed",
+  "stars": 11,
+  "archived": false,
+  "desc": "CO-BED: Information-Theoretic Contextual Optimization via Bayesian Experimental Design",
+  "lang": "Python"
+ },
+ "microsoft/scistanpy": {
+  "full": "microsoft/SciStanPy",
+  "stars": 11,
+  "archived": false,
+  "desc": "Python wrapper around the Stan programming language, designed particularly for use in natural science applications.",
+  "lang": "Python"
+ },
+ "microsoft/data-ai-design-smb": {
+  "full": "microsoft/Data-AI-Design-SMB",
+  "stars": 10,
+  "archived": false,
+  "desc": "Repository for sharing workshops, Code and Projects with SMB, Startups and Corporate customers. ",
+  "lang": "TSQL"
+ },
+ "microsoft/contributor-design-pattern-sample": {
+  "full": "microsoft/contributor-design-pattern-sample",
+  "stars": 10,
+  "archived": true,
+  "desc": "This repo contains sample mobile apps that implement contributor design pattern. This design pattern was evolved to esta",
+  "lang": "Kotlin"
+ },
+ "microsoft/mixllm": {
+  "full": "microsoft/MixLLM",
+  "stars": 10,
+  "archived": false,
+  "desc": "LLM Quantization with Global Mixed-precision between Output-features and Highly-efficient System Design",
+  "lang": "C++"
+ },
+ "microsoft/vow4sike_on_hw": {
+  "full": "microsoft/vOW4SIKE_on_HW",
+  "stars": 10,
+  "archived": true,
+  "desc": "Implementation of the parallel collision search algorithm vOW using hardware/software co-design to assess the classical ",
+  "lang": "C"
+ },
+ "microsoft/windowscloudacademy": {
+  "full": "microsoft/WindowsCloudAcademy",
+  "stars": 10,
+  "archived": false,
+  "desc": "The Winodws Cloud Academy is designed to help you get hands-on experience with Windows 365 (W365), Azure Virtual Desktop",
+  "lang": "PowerShell"
+ },
+ "microsoft/foodvibes-ai": {
+  "full": "microsoft/foodvibes-ai",
+  "stars": 10,
+  "archived": false,
+  "desc": "FoodVibes is a platform designed to enhance the efficiency and transparency of supply chains by enabling real-time track",
+  "lang": "TypeScript"
+ },
+ "microsoft/dstoolkit-ai-jumpstart-kit": {
+  "full": "microsoft/dstoolkit-AI-Jumpstart-Kit",
+  "stars": 9,
+  "archived": true,
+  "desc": "Toolkit designed to streamline and accelerate the adoption of AI technologies. ",
+  "lang": "C#"
+ },
+ "microsoft/vanarsdel": {
+  "full": "microsoft/VanArsdel",
+  "stars": 173,
+  "archived": true,
+  "desc": "VanArsdel Application UWP Sample",
+  "lang": "C#"
+ },
+ "microsoft/windows-appconsult-blog": {
+  "full": "microsoft/Windows-AppConsult-Blog",
+  "stars": 7,
+  "archived": false,
+  "desc": "Our blog posts and metadata, when released in markdown. ",
+  "lang": "HTML"
+ },
+ "microsoft/windows-appconsult-samples-uwp": {
+  "full": "microsoft/Windows-AppConsult-Samples-UWP",
+  "stars": 23,
+  "archived": true,
+  "desc": "UWP samples ",
+  "lang": "C#"
+ },
+ "microsoft/coretemplatestudio": {
+  "full": "microsoft/CoreTemplateStudio",
+  "stars": 109,
+  "archived": true,
+  "desc": "Core is the main generation library for Windows Template Studio and Web Template Studio.  A quick way to build UWP, WPF ",
+  "lang": "C#"
+ },
+ "microsoft/react-native-devblog": {
+  "full": "microsoft/react-native-devblog",
+  "stars": 9,
+  "archived": false,
+  "desc": "Repository hosting the markdown files for the React Native dev blog",
+  "lang": null
+ },
+ "microsoft/accessibility-insights-web": {
+  "full": "microsoft/accessibility-insights-web",
+  "stars": 966,
+  "archived": false,
+  "desc": "Accessibility Insights for Web",
+  "lang": "TypeScript"
+ }
+}
